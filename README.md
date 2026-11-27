@@ -1,7 +1,5 @@
 # Practica 09 - Aceptacion-rechazo de Von Neumann
 
-Simulacion | UNL | Python y Java | Arquitectura MVC y principio KISS.
-
 La guia solicita Python para f(x)=2x, g(x)=1 y N=1000, 5000, 10000. Tambien incluye f(x)=3x^2. Java replica el experimento; adicionalmente se compara g(x)=2x para estudiar la influencia de la propuesta. Todas las densidades tienen soporte [0,1].
 
 ## 1. Instalar requisitos en Ubuntu
@@ -36,15 +34,7 @@ python -m pip install -r requirements.txt
 
 No uses sudo pip. Si abres otra terminal, vuelve a activar .venv desde la raiz del proyecto.
 
-## 4. Ejecutar todo
-
-```bash
-bash scripts/ejecutar_todo.sh
-```
-
-El script ejecuta Python, compila y ejecuta Java, compara todos los datos y ejecuta las pruebas. Los resultados se regeneran en resultados/.
-
-## 5. Ejecutar por separado
+## 4. Ejecutar por separado
 
 Python (desde la raiz, con .venv activo):
 
@@ -67,7 +57,7 @@ python3 python/controlador/comparar.py
 python3 -m unittest discover -s pruebas -v
 ```
 
-## 6. Estructura MVC
+## 5. Estructura MVC
 
 ```text
 python/
