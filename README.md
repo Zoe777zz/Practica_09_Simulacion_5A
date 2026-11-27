@@ -85,7 +85,7 @@ resultados/
 
 Modelo: genera uniformes, candidatos y calcula aceptacion. Controlador: organiza seis escenarios. Vista: exporta CSV, imprime resumen y, en Python, genera graficas. Main inicia el controlador. Java no requiere dependencias externas.
 
-## 7. Parametros y resultados
+## 6. Parametros y resultados
 
 Semilla 2026, LCG de 32 bits compartido entre lenguajes. Se reinicia la semilla por escenario para comparar con numeros comunes; las corridas de diferente N son prefijos, no replicas independientes. N es el numero de candidatos, no el de aceptados. El criterio general es U <= f(X)/(M*g(X)). Para g uniforme: M=2 o 3; para g triangular: M=1 o 1.5. Eficiencia teorica=100/M. El error se expresa en puntos porcentuales. El LCG es didactico, no criptografico.
 
