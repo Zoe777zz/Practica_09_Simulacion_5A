@@ -1,0 +1,2 @@
+muestras: 46000 filas coinciden (tolerancia 1e-10).
+resumen: 6 filas coinciden (tolerancia 1e-10).
